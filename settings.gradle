@@ -1,0 +1,3 @@
+include ':foxsdk_ad'
+include ':app'
+rootProject.name = "WishFoxAdSdk"
