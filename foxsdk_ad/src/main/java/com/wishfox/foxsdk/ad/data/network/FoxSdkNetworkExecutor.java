@@ -1,4 +1,7 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.network;
+
+import com.wishfox.foxsdk.ad.data.model.FoxSdkBaseResponse;
+import com.wishfox.foxsdk.ad.data.model.network.FoxSdkNetworkResult;
 
 import java.io.IOException;
 import java.net.ConnectException;
@@ -90,28 +93,6 @@ public class FoxSdkNetworkExecutor {
     }
 
     /**
-     * 处理分页异常 - 返回原始类型，由调用方进行类型转换
-     */
-    private static FoxSdkNetworkResult<?> handlePageException(Throwable e, int page) {
-        String errorMessage;
-        if (e instanceof IOException || e instanceof SocketTimeoutException ||
-                e instanceof UnknownHostException || e instanceof ConnectException) {
-            errorMessage = "网络连接失败";
-        } else if (e instanceof HttpException) {
-            errorMessage = e.getMessage() != null ? e.getMessage() : "网络连接失败，请检查网络设置";
-        } else if (e instanceof com.google.gson.JsonParseException ||
-                e instanceof org.json.JSONException) {
-            errorMessage = e.getMessage() != null ? e.getMessage() : "解析错误，请稍后再试";
-        } else if (e instanceof TimeoutException) {
-            errorMessage = e.getMessage() != null ? e.getMessage() : "网络连接超时，请稍后重试";
-        } else {
-            errorMessage = "加载失败: " + e.getMessage();
-        }
-
-        return FoxSdkNetworkResult.pageError(errorMessage, page, -1);
-    }
-
-    /**
      * 专门为具体类型处理异常的方法
      */
     private static <T> FoxSdkNetworkResult<T> handleExceptionForType(Throwable e) {
@@ -138,9 +119,5 @@ public class FoxSdkNetworkExecutor {
 
     public interface FoxSdkApiCall<T> {
         T execute() throws Exception;
-    }
-
-    public interface FoxSdkPageApiCall<T> {
-        FoxSdkBaseResponse<T> execute(int page, int pageSize) throws Exception;
     }
 }

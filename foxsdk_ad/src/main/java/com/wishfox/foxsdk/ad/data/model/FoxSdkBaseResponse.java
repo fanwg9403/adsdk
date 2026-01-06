@@ -1,4 +1,4 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.model;
 
 /**
  * 主要功能:
@@ -11,15 +11,13 @@ public class FoxSdkBaseResponse<T> {
     private int code;
     private String msg;
     private T data;
-    private int total;
 
     public FoxSdkBaseResponse() {}
 
-    public FoxSdkBaseResponse(int code, String msg, T data, int total) {
+    public FoxSdkBaseResponse(int code, String msg, T data) {
         this.code = code;
         this.msg = msg;
         this.data = data;
-        this.total = total;
     }
 
     public int getCode() {
@@ -44,14 +42,6 @@ public class FoxSdkBaseResponse<T> {
 
     public void setData(T data) {
         this.data = data;
-    }
-
-    public int getTotal() {
-        return total;
-    }
-
-    public void setTotal(int total) {
-        this.total = total;
     }
 
     public boolean isSuccess() {

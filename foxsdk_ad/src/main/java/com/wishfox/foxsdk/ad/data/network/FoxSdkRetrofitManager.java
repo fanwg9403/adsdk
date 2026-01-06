@@ -1,7 +1,11 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.network;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
+import com.wishfox.foxsdk.ad.core.FoxSdkConfig;
+import com.wishfox.foxsdk.ad.data.network.interceptor.FoxSdkHeaderInterceptor;
+import com.wishfox.foxsdk.ad.data.network.interceptor.FoxSdkLoggingInterceptor;
+import com.wishfox.foxsdk.ad.utils.FoxSdkLogger;
 
 import java.util.concurrent.TimeUnit;
 

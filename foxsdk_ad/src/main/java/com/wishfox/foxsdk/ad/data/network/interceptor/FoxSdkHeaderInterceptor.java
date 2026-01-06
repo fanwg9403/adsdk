@@ -1,4 +1,6 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.network.interceptor;
+
+import com.wishfox.foxsdk.ad.core.FoxSdkConfig;
 
 import java.util.Locale;
 

@@ -1,4 +1,4 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.core;
 
 import android.content.pm.ActivityInfo;
 

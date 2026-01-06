@@ -1,6 +1,8 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.utils;
 
 import android.util.Log;
+
+import com.wishfox.foxsdk.ad.BuildConfig;
 
 /**
  * 主要功能:

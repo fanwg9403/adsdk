@@ -1,4 +1,7 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.network.interceptor;
+
+import com.wishfox.foxsdk.ad.core.FoxSdkConfig;
+import com.wishfox.foxsdk.ad.utils.FoxSdkLogger;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

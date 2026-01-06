@@ -1,4 +1,4 @@
-package com.wishfox.foxsdk.ad;
+package com.wishfox.foxsdk.ad.data.network;
 
 /**
  * 主要功能:
@@ -8,4 +8,5 @@ package com.wishfox.foxsdk.ad;
  * @date: 2025年12月26日 15:57
  */
 public interface FoxSdkApiService {
+
 }
